@@ -38,6 +38,20 @@ wheels = [
 ]
 
 [[package]]
+name = "django-silk"
+version = "5.4.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "django" },
+    { name = "gprof2dot" },
+    { name = "sqlparse" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/d6/3d/0d2b235ff915599ca64255a7ca496ff863e7640a9708955f162187255ea3/django_silk-5.4.1.tar.gz", hash = "sha256:4c09b2ff37a45af70553cb04ff507f512abfc768646de13373b9741fe8d538da", size = 4495005, upload-time = "2025-08-13T06:10:01.034Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/46/8a/3b8128a6404a658ffdb348c1e0e1c575f736f5a0d4deaba9700b31cfa6c1/django_silk-5.4.1-py3-none-any.whl", hash = "sha256:3625acc029f172bd94fd32284ec49a07552c5e58f02ede26db90a2fa33e9507e", size = 1944345, upload-time = "2025-08-13T06:10:21.994Z" },
+]
+
+[[package]]
 name = "djangorestframework"
 version = "3.16.1"
 source = { registry = "https://pypi.org/simple" }
@@ -56,6 +70,7 @@ source = { virtual = "." }
 dependencies = [
     { name = "django" },
     { name = "django-extensions" },
+    { name = "django-silk" },
     { name = "djangorestframework" },
     { name = "pillow" },
 ]
@@ -64,8 +79,18 @@ dependencies = [
 requires-dist = [
     { name = "django", specifier = ">=5.2.5" },
     { name = "django-extensions", specifier = ">=4.1" },
+    { name = "django-silk", specifier = ">=5.4.1" },
     { name = "djangorestframework", specifier = ">=3.16.1" },
     { name = "pillow", specifier = ">=11.3.0" },
+]
+
+[[package]]
+name = "gprof2dot"
+version = "2025.4.14"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/bb/fd/cad13fa1f7a463a607176432c4affa33ea162f02f58cc36de1d40d3e6b48/gprof2dot-2025.4.14.tar.gz", hash = "sha256:35743e2d2ca027bf48fa7cba37021aaf4a27beeae1ae8e05a50b55f1f921a6ce", size = 39536, upload-time = "2025-04-14T07:21:45.76Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/71/ed/89d760cb25279109b89eb52975a7b5479700d3114a2421ce735bfb2e7513/gprof2dot-2025.4.14-py3-none-any.whl", hash = "sha256:0742e4c0b4409a5e8777e739388a11e1ed3750be86895655312ea7c20bd0090e", size = 37555, upload-time = "2025-04-14T07:21:43.319Z" },
 ]
 
 [[package]]
